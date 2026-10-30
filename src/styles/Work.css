@@ -1,0 +1,58 @@
+.work { background: var(--white); }
+.case-list { border-top: 1px solid var(--border); }
+.case-item {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr) 180px;
+  gap: var(--space-8);
+  align-items: start;
+  padding: var(--space-8) 0;
+  border-bottom: 1px solid var(--border);
+}
+.case-company {
+  font-size: var(--fs-small);
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.4;
+  padding-top: var(--space-1);
+}
+.case-year {
+  font-size: var(--fs-micro);
+  color: var(--muted);
+  margin-top: var(--space-1);
+}
+.case-title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  margin-bottom: var(--space-3);
+  text-wrap: balance;
+}
+.case-body {
+  font-size: var(--fs-body-s);
+  color: var(--body-soft);
+  line-height: 1.7;
+  max-width: 560px;
+  text-wrap: pretty;
+}
+.case-outcomes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+.outcome { text-align: right; }
+.outcome-num {
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  font-weight: 700;
+  color: var(--blue);
+  line-height: 1;
+  margin-bottom: var(--space-1);
+}
+.outcome-label {
+  font-size: var(--fs-micro);
+  color: var(--muted);
+  line-height: 1.45;
+}
