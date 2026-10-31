@@ -87,7 +87,7 @@ a:focus-visible, .btn-primary:focus-visible {
   margin-bottom: var(--head-gap);
 }
 .section-label {
-  font-size: var(--fs-micro);
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--blue);
   letter-spacing: 0.08em;
