@@ -26,8 +26,8 @@ export default function About() {
     <section className="section about" id="about" aria-labelledby="about-title">
       <div className="section-inner">
         <div className="section-head">
-          <p className="section-label">About</p>
-          <h2 className="section-title" id="about-title">Not an order-taker.</h2>
+          <p className="section-label">About Me</p>
+          <h2 className="section-title" id="about-title">Where talent and strategy meet to produce exceptional delivery and results.</h2>
         </div>
         <div className="about-grid">
           <div className="about-body">
