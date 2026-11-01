@@ -17,7 +17,7 @@ const details = [
   },
   {
     label: 'Based in',
-    value: 'Boston, MA',
+    value: 'Boston, MA · Open to travel',
   },
 ];
 

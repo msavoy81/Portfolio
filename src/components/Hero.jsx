@@ -9,7 +9,7 @@ export default function Hero() {
           <img src="/headshot.jpg" alt="Portrait of Michael Savoy" width="180" height="180" />
         </div>
         <div className="hero-text">
-          <p className="hero-tag">Boston, MA · Available for consulting</p>
+          <p className="hero-tag">Boston, MA</p>
           <h1 className="hero-headline">Trusted talent consultant, partner, and problem solver.</h1>
           <p className="hero-sub">I help senior leaders build and scale teams through digital transformation, high growth, and the moments that define their company.</p>
           <div className="hero-ctas">
