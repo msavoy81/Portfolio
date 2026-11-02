@@ -1,10 +1,42 @@
 .projects { background: var(--dark); }
 .projects .section-title { color: var(--on-dark-1); }
 .projects .section-label { color: var(--blue-light); }
-.projects .section-intro { color: var(--on-dark-2); }
+.projects .section-intro { color: var(--on-dark-2); max-width: 560px; }
+
+.project-featured {
+  display: flex;
+  gap: clamp(32px, 5vw, 64px);
+  align-items: flex-start;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--line-dark);
+  border-radius: 12px;
+  padding: clamp(32px, 4vw, 56px);
+  margin-bottom: 2px;
+}
+.project-featured-text {
+  flex: 1;
+  min-width: 0;
+}
+.project-featured-media {
+  flex-shrink: 0;
+  width: clamp(260px, 35%, 420px);
+}
+.project-placeholder {
+  width: 100%;
+  aspect-ratio: 16/10;
+  border: 1px dashed rgba(255,255,255,0.18);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-micro);
+  color: var(--on-dark-3);
+  letter-spacing: 0.04em;
+}
+
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 2px;
 }
 .project-card {
