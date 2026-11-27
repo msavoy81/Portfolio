@@ -1,6 +1,6 @@
 .hero {
   background: var(--dark);
-  min-height: 44rem;
+  min-height: auto;
   display: flex;
   align-items: center;
   padding: clamp(56px, 8vw, 96px) var(--gutter);

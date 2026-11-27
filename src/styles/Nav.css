@@ -39,3 +39,8 @@
   transition: color 0.2s ease;
 }
 .nav-links a:hover { color: var(--on-dark-1); }
+.nav-links a.active {
+  color: var(--on-dark-1);
+  border-bottom: 2px solid var(--blue);
+  padding-bottom: 2px;
+}

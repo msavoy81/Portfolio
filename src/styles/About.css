@@ -1,4 +1,4 @@
-.about { background: var(--off-white); }
+.about { background: var(--off-white); padding-top: 60px; }
 .about-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
